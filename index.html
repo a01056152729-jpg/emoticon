@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>도전모티 · 작은 도전, 다정한 하루</title>
+<meta name="description" content="이모티콘 작가 '도전하는 50' 심영란의 작업실, 도전모티. 네이버 OGQ 승인작 8종과 브랜드·맞춤 이모티콘 제작을 소개합니다.">
+<meta name="theme-color" content="#FAF5EE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='15' ry='15' fill='%23069860'/%3E%3Cpath d='M9 17l4 4 9-10' fill='none' stroke='%23ffe000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<div class="strip">
+  <p><span class="dot"></span> 네이버 OGQ 승인작 8종이 마켓에서 판매 중이에요 <a href="https://ogqmarket.naver.com/creators/%EB%8F%84%EC%A0%84%ED%95%98%EB%8A%9450" target="_blank" rel="noopener noreferrer">OGQ에서 보기 <span aria-hidden="true">↗</span></a></p>
+</div>
+
+<header class="head">
+  <a class="brand" href="#home" aria-label="도전모티 홈"><img src="assets/logo-trim.png" alt="도전모티"></a>
+  <button id="menu" class="menu-btn" aria-expanded="false" aria-controls="nav">
+    <span class="menu-ico" aria-hidden="true"></span><span class="menu-txt">메뉴</span>
+  </button>
+  <nav id="nav" aria-label="주 메뉴">
+    <a href="#collection" data-route="collection">작품관</a>
+    <a href="#brand" data-route="brand">브랜드 이모티콘</a>
+    <a href="#studio" data-route="studio">스튜디오</a>
+    <a href="#lounge" data-route="lounge">소통방</a>
+  </nav>
+  <div class="head-right">
+    <a class="ghost-link" href="https://ogqmarket.naver.com/creators/%EB%8F%84%EC%A0%84%ED%95%98%EB%8A%9450" target="_blank" rel="noopener noreferrer">OGQ 마켓 <span aria-hidden="true">↗</span></a>
+    <div id="account"></div>
+  </div>
+</header>
+
+<main id="main"></main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <img src="assets/logo-trim.png" alt="도전모티">
+      <p class="foot-tag">작은 도전이 만드는<br>일상의 다정한 표현.</p>
+    </div>
+    <div class="foot-info">
+      <p><strong>심영란</strong> · 활동명 도전하는 50</p>
+      <p><a href="mailto:yinglan222@naver.com">yinglan222@naver.com</a></p>
+      <p><a href="tel:01056152729">010-5615-2729</a></p>
+      <p class="muted">대구에서 만들고 있습니다.</p>
+    </div>
+    <nav class="foot-links" aria-label="바닥 메뉴">
+      <a href="#about">작가 소개</a>
+      <a href="#collection">작품관</a>
+      <a href="#shop">굿즈</a>
+      <a href="#notices">공지·이벤트</a>
+      <a href="#privacy">개인정보 안내</a>
+      <a href="#terms">이용 안내</a>
+      <a href="#admin">관리자 체험</a>
+    </nav>
+  </div>
+  <div class="foot-bottom">
+    <p>© 2026 도전모티. 캐릭터와 콘텐츠의 무단 사용을 금합니다.</p>
+    <p class="muted">네이버 OGQ 마켓에서 <a href="https://ogqmarket.naver.com/creators/%EB%8F%84%EC%A0%84%ED%95%98%EB%8A%9450" target="_blank" rel="noopener noreferrer">도전하는50</a>을 검색해 보세요.</p>
+  </div>
+</footer>
+
+<dialog id="modal" aria-labelledby="modaltitle">
+  <button id="close" class="modal-close" aria-label="닫기">×</button>
+  <div id="modalbody"></div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
